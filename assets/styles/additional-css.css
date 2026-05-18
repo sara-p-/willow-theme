@@ -454,6 +454,10 @@ button.gm-ui-hover-effect {
   line-height: 1.5 !important;
 }
 
+#wpsl-gmap .wpsl-info-actions {
+  display: none !important;
+}
+
 @media screen and (max-width: 782px) {
   #wpsl-wrap #wpsl-gmap {
     height: 600px !important;

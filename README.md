@@ -50,4 +50,4 @@ The map is added through a shortcode: [wpsl_map category="show-on-map"].
 
 ### Custom Functions and Markers
 
-There are some additional custom functions in the functions.php file that add custom marker icons. The marker icon image files are located in /assets/wpsl-markers.
+There are some additional custom functions in the functions.php file that add custom marker icons. The marker icon image files are located in /assets/wpsl-markers. One of the markers (empty_marker) is just a transparent file. This was done because we don't actually want a marker for the "start location", only the store locations. Since there has to be a marker for the start location, we have made it transparent so that it doesn't show on the front end.
