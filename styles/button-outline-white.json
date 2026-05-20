@@ -7,19 +7,20 @@
   "styles": {
     "color": {
       "background": "transparent",
-      "text": "var:preset|color|white"
+      "text": "var(--wp--preset--color--white)"
     },
     "border": {
       "radius": "30px",
       "style": "solid",
       "width": "1px",
-      "color": "var:preset|color|white"
+      "color": "var(--wp--preset--color--white)"
     },
     ":hover": {
       "color": {
         "background": "var(--wp--preset--color--white)",
         "text": "var(--wp--preset--color--pink)"
       }
-    }
+    },
+    "css": "&:hover { background-color: var(--wp--preset--color--white); color: var(--wp--preset--color--pink); }"
   }
 }

@@ -7,13 +7,13 @@
   "styles": {
     "color": {
       "background": "transparent",
-      "text": "var:preset|color|red"
+      "text": "var(--wp--preset--color--red)"
     },
     "border": {
       "radius": "30px",
       "style": "solid",
       "width": "1px",
-      "color": "var:preset|color|red"
+      "color": "var(--wp--preset--color--red)"
     },
     "spacing": {
       "padding": {
@@ -32,6 +32,7 @@
         "background": "var(--wp--preset--color--red)",
         "text": "var(--wp--preset--color--white)"
       }
-    }
+    },
+    "css": "&:hover { background-color: var(--wp--preset--color--red); color: var(--wp--preset--color--white); }"
   }
 }
