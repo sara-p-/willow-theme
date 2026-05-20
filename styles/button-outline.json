@@ -6,13 +6,14 @@
   "blockTypes": ["core/button"],
   "styles": {
     "color": {
-      "background": "transparent",
+      "background": "var:preset|color|white",
       "text": "var:preset|color|red"
     },
     "border": {
       "radius": "30px",
       "style": "solid",
-      "width": "1px"
+      "width": "1px",
+      "color": "var|preset|color|red"
     },
     "spacing": {
       "padding": {
@@ -20,6 +21,12 @@
         "left": "4rem",
         "right": "4rem",
         "top": "4px"
+      }
+    },
+    ":hover": {
+      "color": {
+        "background": "var(--wp--preset--color--red)",
+        "text": "var(--wp--preset--color--pink)"
       }
     }
   }

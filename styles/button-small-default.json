@@ -9,16 +9,11 @@
       "background": "var:preset|color|pink",
       "text": "var:preset|color|white"
     },
-    ":hover": {
-      "color": {
-        "background": "var:preset|color|red",
-        "text": "var:preset|color|pink"
-      }
-    },
     "border": {
+      "color": "var(--wp--preset--color--pink)",
       "radius": "30px",
-      "style": "none",
-      "width": "0px"
+      "style": "solid",
+      "width": "1px"
     },
     "spacing": {
       "padding": {
@@ -31,6 +26,12 @@
     "typography": {
       "fontSize": "18px",
       "fontWeight": "600"
+    },
+    ":hover": {
+      "color": {
+        "background": "var(--wp--preset--color--white)",
+        "text": "var(--wp--preset--color--pink)"
+      }
     }
   }
 }
