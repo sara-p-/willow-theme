@@ -487,6 +487,7 @@ button.gm-ui-hover-effect {
   border: 1px solid var(--wp--preset--color--pink);
   border-radius: 30px;
   font-size: 1rem;
+  box-sizing: border-box;
 }
 
 .wpcf7 input.wpcf7-submit {

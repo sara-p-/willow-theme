@@ -1,15 +1,15 @@
 <?php
 // Remove WP Block Patterns
-// add_filter( 'should_load_remote_block_patterns', '__return_false' );
+add_filter( 'should_load_remote_block_patterns', '__return_false' );
 
 
 function prefix_remove_core_patterns() {
     remove_theme_support( 'core-block-patterns' );
 }
-// add_action( 'after_setup_theme', 'prefix_remove_core_patterns' );
+add_action( 'after_setup_theme', 'prefix_remove_core_patterns' );
 
 // Removing Block Plugin Directory thing
-// remove_action('enqueue_block_editor_assets', 'wp_enqueue_editor_block_directory_assets');
+remove_action('enqueue_block_editor_assets', 'wp_enqueue_editor_block_directory_assets');
 
 // Removing OpenVerse Media Library
 add_filter( 'block_editor_settings_all', function( $settings ) {
@@ -24,7 +24,7 @@ function willow_allowed_block_types($allowed_block_types, $editor_context) {
   return willow_deny_list_blocks();
 }
 
-add_filter('allowed_block_types_all', 'willow_allowed_block_types', 10, 2);
+// add_filter('allowed_block_types_all', 'willow_allowed_block_types', 10, 2);
 
 // function that dictates the blocks that you don't want
 function willow_deny_list_blocks() {
