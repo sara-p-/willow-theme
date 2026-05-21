@@ -23,12 +23,6 @@
         "top": "4px"
       }
     },
-    ":hover": {
-      "color": {
-        "background": "var(--wp--preset--color--red)",
-        "text": "var(--wp--preset--color--pink)"
-      }
-    },
     "css": "&:hover { background-color: var(--wp--preset--color--red); color: var(--wp--preset--color--pink); }"
   }
 }

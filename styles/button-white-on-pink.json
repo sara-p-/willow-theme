@@ -15,12 +15,6 @@
       "style": "solid",
       "width": "1px"
     },
-    ":hover": {
-      "color": {
-        "background": "var(--wp--preset--color--white)",
-        "text": "var(--wp--preset--color--pink)"
-      }
-    },
     "css": "&:hover { background-color: var(--wp--preset--color--white); color: var(--wp--preset--color--pink); }"
   }
 }

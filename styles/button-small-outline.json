@@ -27,12 +27,6 @@
       "fontSize": "18px",
       "fontWeight": "600"
     },
-    ":hover": {
-      "color": {
-        "background": "var(--wp--preset--color--red)",
-        "text": "var(--wp--preset--color--white)"
-      }
-    },
     "css": "&:hover { background-color: var(--wp--preset--color--red); color: var(--wp--preset--color--white); }"
   }
 }
