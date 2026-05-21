@@ -16,6 +16,9 @@
       "customGradient": false,
       "defaultGradients": false,
       "defaultPalette": false,
+      "duotone": null,
+      "customDuotone": false,
+      "defaultDuotone": false,
       "gradients": [
         {
           "color": "#CEDA9D",
@@ -213,7 +216,13 @@
   },
   "styles": {
     "spacing": {
-      "blockGap": "0px"
+      "blockGap": "0px",
+      "padding": {
+        "top": "0px",
+        "right": "1.625rem",
+        "bottom": "0px",
+        "left": "1.625rem"
+      }
     },
     "typography": {
       "fontFamily": "var(--wp--preset--font-family--helvetica)",
