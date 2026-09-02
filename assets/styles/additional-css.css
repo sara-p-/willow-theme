@@ -292,6 +292,11 @@ footer .mobile-social-list {
   padding-left: 4rem !important;
 }
 
+/* Chrome Fix (because the closed accordion panel was still showing the padding and making the closed accordion have extra space at the bottom */
+.faq-accordion-panel[hidden] {
+  display: none;
+}
+
 @media screen and (max-width: 782px) {
   .faq-content {
     padding-top: 4rem !important;
