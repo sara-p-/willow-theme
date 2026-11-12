@@ -340,7 +340,7 @@ footer .mobile-social-list {
   }
 }
 
-/* WP Store Locator */
+/*------------- WP Store Locator ---------------*/
 #wpsl-result-list {
   display: none !important;
 }
@@ -383,6 +383,10 @@ footer .mobile-social-list {
   flex: 1;
 }
 
+.willow-location-search #wpsl-search-wrap .wpsl-input.willow-location-input {
+  margin: 0 !important;
+}
+
 .willow-location-search #wpsl-search-wrap .wpsl-input input#wpsl-search-input {
   display: block;
   border-radius: 0px;
@@ -404,8 +408,11 @@ footer .mobile-social-list {
   font-style: italic;
 }
 
-.willow-location-search #wpsl-search-wrap form .wpsl-search-btn-wrap {
-  margin: 0;
+.willow-location-search
+  #wpsl-search-wrap
+  form
+  .wpsl-search-btn-wrap.willow-wpsl-search-btn-wrap {
+  margin: 0 !important;
   z-index: 1;
 }
 
@@ -426,6 +433,15 @@ footer .mobile-social-list {
   padding: 9px 2rem;
 }
 
+/* Location Window Box Thing */
+.gm-style-iw.gm-style-iw-c.wpsl-infobox {
+  border: 2px solid var(--wp--preset--color--red);
+}
+
+.gm-style .gm-style-iw-tc:after {
+  background-color: var(--wp--preset--color--red) !important;
+}
+
 .gm-style-iw {
   color: var(--wp--preset--color--red) !important;
   overflow: visible !important;
@@ -437,11 +453,28 @@ footer .mobile-social-list {
 
 .gm-style-iw-d {
   padding-right: 2rem !important;
-  overflow: hidden !important;
+  /* overflow: hidden !important; */
 }
 
 .gm-style-iw-chr {
   height: 0px;
+}
+
+.gm-style-iw-d
+  .wpsl-info-window
+  p:not(.wpsl-icon-address):has(> .wpsl-store-thumb) {
+  display: flex;
+  flex-direction: column;
+}
+
+img.wpsl-store-thumb.wp-post-image {
+  height: 20px !important;
+  width: 20px !important;
+  margin-bottom: 12px !important;
+}
+
+.wpsl-info-window .wpsl-contact-details a {
+  font-size: 0.8rem !important;
 }
 
 button.gm-ui-hover-effect {
@@ -461,7 +494,7 @@ button.gm-ui-hover-effect {
 }
 
 #wpsl-gmap .wpsl-info-actions {
-  display: none !important;
+  /* display: none !important; */
 }
 
 @media screen and (max-width: 782px) {
